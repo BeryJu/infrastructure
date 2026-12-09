@@ -2,7 +2,7 @@ terraform {
   required_providers {
     grafana = {
       source  = "grafana/grafana"
-      version = "5.1.0"
+      version = "5.2.0"
     }
     http = {
       source  = "hashicorp/http"
