@@ -9,7 +9,7 @@ dependencies = [
     "ansible==15.1.0",
     "ara==1.8.0",
     "bcrypt==5.1.0",
-    "boto3==1.44.22",
+    "boto3==1.44.23",
     "hvac==2.4.0",
     "passlib==1.9.6",
     "python-dateutil==2.9.0.post0",
