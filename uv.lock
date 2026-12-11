@@ -527,7 +527,6 @@ version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
     { name = "ansible" },
-    { name = "ansible-lint" },
     { name = "ara" },
     { name = "bcrypt" },
     { name = "boto3" },
@@ -542,12 +541,12 @@ dependencies = [
 [package.dev-dependencies]
 dev = [
     { name = "ansible-dev-tools" },
+    { name = "ansible-lint" },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "ansible", specifier = "==15.1.0" },
-    { name = "ansible-lint", specifier = "==26.11.1" },
     { name = "ara", specifier = "==1.8.0" },
     { name = "bcrypt", specifier = "==5.1.0" },
     { name = "boto3", specifier = "==1.44.22" },
@@ -560,7 +559,10 @@ requires-dist = [
 ]
 
 [package.metadata.requires-dev]
-dev = [{ name = "ansible-dev-tools", specifier = "==26.11.1" }]
+dev = [
+    { name = "ansible-dev-tools", specifier = "==26.11.1" },
+    { name = "ansible-lint", specifier = "==26.11.1" },
+]
 
 [[package]]
 name = "iniconfig"
