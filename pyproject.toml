@@ -12,7 +12,7 @@ dependencies = [
     "boto3==1.45.0",
     "hvac==2.4.0",
     "passlib==1.9.6",
-    "python-dateutil==2.9.0.post0",
+    "python-dateutil==4.0.0",
     "python-gitlab==9.0.1",
     "pytz==2026.6",
     "rpds-py==2026.9.1",
