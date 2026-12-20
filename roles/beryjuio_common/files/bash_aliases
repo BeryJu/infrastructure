@@ -1,0 +1,34 @@
+# Managed by Ansible, ported from ~/.config/fish/config.fish
+alias vl='vault login -path=authentik/ -method=oidc'
+# Docker
+alias dc='docker compose'
+alias dup='docker compose up -d'
+alias nr='npm run'
+alias kgwp='watch kubectl get pods --all-namespaces -o wide'
+# utilities
+alias tf='terraform'
+alias sentry-cli-b='docker run -it --rm -e SENTRY_URL=https://sentry.beryju.org/ -v "$PWD":/work -v ~/.sentryclirc:/root/.sentryclirc getsentry/sentry-cli'
+alias keytool='docker run --rm -v "$PWD":"$PWD" openjdk keytool'
+alias az='docker run -it --rm -v "$HOME"/.ssh:/root/.ssh -v "$HOME"/.azure:/root/.azure -v "$HOME"/.kube:/root/.kube mcr.microsoft.com/azure-cli az'
+# Ansible
+alias gi='ansible-galaxy install -p ./roles -r requirements.yml --verbose --force'
+alias gix="find . -maxdepth 1 -type d -name 'env_*' -exec sh -c 'cd {} && echo {} && ansible-galaxy install -p ./roles -r requirements.yml --force >/dev/null' \;"
+alias ap='ansible-playbook --diff'
+alias apj="ap --ssh-common-args='-o ProxyCommand=\"ssh -W %h:%p -q vl-warp.haufe-ep.de\"'"
+alias al='ansible-lint --exclude=roles/ site.yml'
+alias ff='flux reconcile source git flux-system'
+alias ssht='ssh -o "StrictHostKeyChecking no" -o "UserKnownHostsFile /dev/null"'
+# GitHub
+alias gpr="GH_FORCE_TTY=100% gh pr list -L 100 | fzf --ansi --preview 'GH_FORCE_TTY=100% gh pr view {1}' --preview-window down --header-lines 4 | awk '{print \$1}' | xargs gh pr checkout"
+alias gpa="GH_FORCE_TTY=100% gh pr list -L 100 | fzf -m --ansi --preview 'GH_FORCE_TTY=100% gh pr checks {1}' --header-lines 4 | awk '{print \$1}' | xargs -n1 gh pr review --approve"
+alias gpm="GH_FORCE_TTY=100% gh pr list -L 100 | fzf -m --ansi --preview 'GH_FORCE_TTY=100% gh pr checks {1}' --header-lines 4 | awk '{print \$1}' | xargs -n1 gh pr merge -s -d"
+alias gpu="GH_FORCE_TTY=100% gh pr list -L 100 --label 'dependencies' | fzf -m --ansi --preview 'GH_FORCE_TTY=100% gh pr checks {1}' --header-lines 4 | awk '{print \$1}' | xargs -n1 gh pr update-branch --rebase"
+alias pr='gh pr checkout'
+
+alias es-sync='kubectl annotate es --all force-sync=$(date +%s) --overwrite'
+alias cf='cloudflared tunnel run authentik-dev'
+alias g='git'
+alias commit='git commit'
+alias pull='git pull'
+alias sw='git co'
+
