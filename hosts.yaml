@@ -23,6 +23,8 @@ standalone:
 #    optiplex-3090-g3h24n3.prod.beryju.io:
 #      beryjuio_monitoring_secure: false
     sentry1.prod.beryju.io:
+    jens-dev.brs.beryju.io:
+      beryjuio_monitoring_secure: false
     unifi.brs.beryju.io:
       beryjuio_monitoring_secure: false
 
