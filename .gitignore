@@ -181,3 +181,5 @@ pyrightconfig.json
 modules/**
 !modules/beryjuorg**
 *.key
+
+ansible.key

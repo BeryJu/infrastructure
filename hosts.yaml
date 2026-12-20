@@ -1,15 +1,15 @@
 all:
   hosts:
-    optiplex-3090-bq1plp3.prod.beryju.io:
+    optiplex-3090-bq1plp3.brs.beryju.io:
     kube-api.beryjuio-oci.k8s.beryju.io:
-    optiplex-3090-g3h24n3.prod.beryju.io:
-      beryjuio_containerd_profile: docker
+#    optiplex-3090-g3h24n3.prod.beryju.io:
+#      beryjuio_containerd_profile: docker
     sentry1.prod.beryju.io:
       beryjuio_containerd_profile: docker
 
 kube:
   hosts:
-    optiplex-3090-bq1plp3.prod.beryju.io:
+    optiplex-3090-bq1plp3.brs.beryju.io:
       beryjuio_kube_cluster_name: beryjuio-home
       beryjuio_kube_version: v1.37
       beryjuio_kube_arch: linux/amd64
@@ -20,12 +20,12 @@ kube:
 
 standalone:
   hosts:
-    optiplex-3090-g3h24n3.prod.beryju.io:
-      beryjuio_monitoring_secure: false
+#    optiplex-3090-g3h24n3.prod.beryju.io:
+#      beryjuio_monitoring_secure: false
     sentry1.prod.beryju.io:
-    unifi.prod.beryju.io:
+    unifi.brs.beryju.io:
       beryjuio_monitoring_secure: false
 
-incus:
-  hosts:
-    optiplex-3090-g3h24n3.prod.beryju.io:
+#incus:
+#  hosts:
+#    optiplex-3090-g3h24n3.prod.beryju.io:
