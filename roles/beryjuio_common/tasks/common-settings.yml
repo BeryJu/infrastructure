@@ -1,11 +1,11 @@
-- name: Enable password-less sudo
+- name: Enable password-less sudo for ansible
   ansible.builtin.copy:
     dest: /etc/sudoers.d/beryjuorg-passwordless
     owner: root
     group: root
     mode: "644"
     content: |
-      %sudo ALL=(ALL) NOPASSWD: ALL
+      ansible ALL=(ALL) NOPASSWD: ALL
     validate: 'visudo -cf %s'
 - name: Fix console-setup service on ubuntu 20.04
   ansible.builtin.file:
