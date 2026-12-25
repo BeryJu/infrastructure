@@ -15,7 +15,7 @@ dependencies = [
     "python-dateutil==4.0.0",
     "python-gitlab==9.0.1",
     "pytz==2026.6",
-    "rpds-py==2026.9.1",
+    "rpds-py==2026.12.2",
 ]
 
 [dependency-groups]
