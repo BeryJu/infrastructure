@@ -617,7 +617,7 @@ requires-dist = [
     { name = "bcrypt", specifier = "==5.1.0" },
     { name = "boto3", specifier = "==1.45.10" },
     { name = "hvac", specifier = "==2.4.0" },
-    { name = "passlib", specifier = "==1.9.6" },
+    { name = "passlib", specifier = "==1.10.0" },
     { name = "python-dateutil", specifier = "==4.0.0" },
     { name = "python-gitlab", specifier = "==9.1.0" },
     { name = "pytz", specifier = "==2026.6" },
@@ -814,11 +814,11 @@ wheels = [
 
 [[package]]
 name = "passlib"
-version = "1.9.6"
+version = "1.10.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/72/38/fed8eb065647a00f8bc603f6e55425776760a199a01e86672005da72bf10/passlib-1.9.6.tar.gz", hash = "sha256:f9d440ac69d82781df69bc231b1f48b09f8578766c3baed45d2eb734ae320b46", size = 769955, upload-time = "2026-12-03T07:29:14.367Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/12/33/5ddfe78df56f8fd5cfd47667e4106f581c101cf8c0fd3f0778a3aa45104c/passlib-1.10.0.tar.gz", hash = "sha256:d54418207fc47ff3f32e74cc06935709514bf059e4a03f1827d894f0c1e16af4", size = 775162, upload-time = "2026-12-30T06:25:34.062Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/58/ad/cf298368ab5746a49777b1e398010302fd9f360cd542ac74f4ed7e7fedcd/passlib-1.9.6-py3-none-any.whl", hash = "sha256:6eb8d453f04020d45c0e3c8004e9a9d3ee3a95a20a4f228cd0ad4ef8f4f04084", size = 307305, upload-time = "2026-12-03T07:29:13.142Z" },
+    { url = "https://files.pythonhosted.org/packages/cb/f1/8bdacec5664fe168ee5e8ade95f3d6407a9ac8db1f1525e786802b3027b4/passlib-1.10.0-py3-none-any.whl", hash = "sha256:5c6a8be8e8694327e24bb85bffc9718ab3d20cd167d9ba5320c5de51541de0e9", size = 310752, upload-time = "2026-12-30T06:25:32.537Z" },
 ]
 
 [[package]]
